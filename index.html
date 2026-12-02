@@ -12,6 +12,8 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="style.css?v=app-theme-1">
 <script src="site-theme.js?v=1"></script>
+<link rel="stylesheet" href="screenshot-viewer.css">
+<script src="screenshot-viewer.js" defer></script>
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -25,12 +27,12 @@
       <h1>Build agents you can inspect.</h1>
       <p class="intro">Configure AI agents and workflows, see the requests and tool calls behind each run, and compare changes with repeatable evaluations.</p>
       <a class="button" href="#features">Explore features</a>
-      <figure><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workspace.png"><img src="assets/workspace-light.webp" alt="Agents Notepad agent editor" fetchpriority="high" data-dark-src data-light-alt="Agents Notepad agent editor" data-dark-alt="Agents Notepad workflow designer"></picture></figure>
+      <figure><a class="screenshot-trigger" data-screenshot data-theme-image href="assets/workspace-light.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workspace.png"><img src="assets/workspace-light.webp" alt="Agents Notepad agent editor" fetchpriority="high" data-dark-src data-light-alt="Agents Notepad agent editor" data-dark-alt="Agents Notepad workflow designer"></picture></a></figure>
     </div></section>
     <section class="wrap features" id="features" aria-label="App features">
       <div class="split">
         <div><h2>See what happened in a run</h2><p>Open the execution debugger to review model requests, responses, tool calls and approvals in order. Inspect a saved trace without making another model call.</p></div>
-        <img data-only-theme="dark" src="assets/detail.png" alt="Agents Notepad execution debugger showing the recorded steps of a run" loading="lazy">
+        <a class="screenshot-trigger" data-screenshot data-only-theme="dark" href="assets/detail.png"><img data-only-theme="dark" src="assets/detail.png" alt="Agents Notepad execution debugger showing the recorded steps of a run" loading="lazy"></a>
       </div>
       <div class="pair">
         <article><h2>Compare agent configurations</h2><p>Save versions of instructions and settings, then run the same evaluation cases against them. Use mock tools to test how an agent behaves without calling external services.</p></article>
